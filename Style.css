@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.madre {
+    background-color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.gobierno {
+    height: 60px;
+}
+.azul { background-color: #4A90E2; }
+.negro { background-color: #0F172A; }
+.morado { background-color: #5D4D9A; }
+
+h1, h2 {
+    margin-top: 0;
+    font-size: 2.5rem;
+}
+
+.llamas {
+    border: 5px solid #0F172A;
+    max-width: 100%;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+}
+
+.texto { flex: 1; padding-right: 20px; }
+.content-image { flex: 1; text-align: center; }
+
+.circulo {
+    background: linear-gradient(to bottom, #D81B60, #880E4F);
+    border-radius: 50%;
+    width: 180px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 30px;
+}
+
+.like { width: 100px; }
+
+.footer-gallery {
+    text-align: center;
+    padding: 20px;
+}
+
+.gallery-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.img-frame-small {
+    width: 30%;
+    border: 3px solid #0F172A;
+}
+
+.footer-social {
+    background-color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.red_social {
+    height: 40px;
+}
+
+@media (max-width: 768px) {
+    .container { flex-direction: column; text-align: center; }
+    .gallery-grid { flex-direction: column; align-items: center; }
+    .img-frame-small { width: 80%; }
+}
